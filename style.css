@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e9cba3;
+    color: #0f0c0b;
+    gap: 5px;
+}
+
+header {
+    background: #e69a37;
+    color: rgb(1, 15, 65);
+    text-align: center;
+    padding: 1em;
+    
+}
+
+header .contenair{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logo{
+    height: 80px;
+    border-radius: 80px;
+    object-fit: cover;
+    border-color: rgb(1, 17, 61);
+    border-style: solid;    
+}
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-radius: 20px;
+}
+
+nav a {
+    color: rgb(3, 1, 70);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #610222;
+}
+
+.accueil {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    padding: 15px;
+    gap:5px;
+}
+
+.accueil aside {
+    max-width: 400px;
+}
+
+.accueil img {
+    width: 200px;
+    height: 100px; ;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.accueil img:hover {
+    transform: scale(1.05);
+}
+
+.prof {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.prof .details {
+    width: 45%;
+}
+
+.livres {
+    display: flex;
+    gap: 10px;
+    width: 45%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+.livres img {
+    width: 100px;
+    height: 130px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.livres img:hover {
+    transform: scale(1.1);
+}
+
+.contact-form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    background: #1e88e5;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1565c0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .accueil, .prof {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .prof .details, .livres {
+        width: 100%;
+        text-align: center;
+    }
+}
